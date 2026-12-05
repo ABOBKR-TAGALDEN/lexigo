@@ -1,6 +1,6 @@
 # LexiGo
 
-**Download: [latest APK](https://github.com/ABOBKR-TAGALDEN/lexigo/releases/latest)**
+**Download: [lexigo-debug.apk](https://github.com/ABOBKR-TAGALDEN/lexigo/raw/main/apk/lexigo-debug.apk)** · a debug build for Android 7.0 and newer; Android asks you to allow installs from this source the first time
 
 An Android app that teaches English from the alphabet up: letters first, then everyday words. New users go through a short onboarding, then move across a world map of levels made of lessons. Each lesson mixes learn, listen and choose tasks, ends with a results screen, and progress is saved on the device while achievements unlock as you go. Words are read aloud with text-to-speech.
 

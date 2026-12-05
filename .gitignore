@@ -25,3 +25,4 @@ keystore.properties
 .env
 .env.*
 !.env.example
+!apk/*.apk
