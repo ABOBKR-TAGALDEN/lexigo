@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.LexiGo" parent="Theme.MaterialComponents.Light" />
+</resources>
